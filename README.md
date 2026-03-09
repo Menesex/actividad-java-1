@@ -14,5 +14,8 @@ Desarrollar una aplicación en Java que gestione arreglos unidimensionales para 
 ![2/2](1.png)
 
 ### Realizado por:
-* **Juan José Meneses Jaramillo** - Estudiante
-hhhh
+* **Juan José Meneses Jaramillo**
+* **Andrés David Angulo Galván**
+* **Amy buitrago salazar**
+* **Zaira daniela sepulveda montoya**
+* **Juana Zapata**
